@@ -18,7 +18,7 @@ jobs:
         hsl-version: ['2026.8.4']
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: julia-actions/setup-julia@latest
         with:
           version: ${{ matrix.julia-version }}
